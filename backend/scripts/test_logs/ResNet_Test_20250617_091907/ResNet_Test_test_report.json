@@ -1,0 +1,21 @@
+{
+    "experiment": "ResNet_Test",
+    "timestamp": "2025-06-17 09:19:12",
+    "parameters": {
+        "checkpoint": ".\\checkpoints\\ResNet_best.pth",
+        "data_dir": "./data",
+        "batch_size": 256,
+        "num_workers": 4,
+        "model": "resnet",
+        "num_classes": 10,
+        "log_dir": "./test_logs",
+        "experiment": "ResNet_Test",
+        "gpu": true,
+        "progress": true
+    },
+    "results": {
+        "test_accuracy": 99.59,
+        "test_loss": 0.012066736829979345,
+        "tensorboard_logs": "./test_logs\\ResNet_Test_20250617_091907"
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "experiment": "LeNet_Test",
+    "timestamp": "2025-06-17 09:18:58",
+    "parameters": {
+        "checkpoint": ".\\checkpoints\\LeNet_best.pth",
+        "data_dir": "./data",
+        "batch_size": 256,
+        "num_workers": 4,
+        "model": "lenet",
+        "num_classes": 10,
+        "log_dir": "./test_logs",
+        "experiment": "LeNet_Test",
+        "gpu": true,
+        "progress": true
+    },
+    "results": {
+        "test_accuracy": 99.01,
+        "test_loss": 0.028340848384238778,
+        "tensorboard_logs": "./test_logs\\LeNet_Test_20250617_091853"
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "experiment": "GoogLeNet_Test",
+    "timestamp": "2025-06-17 09:17:34",
+    "parameters": {
+        "checkpoint": ".\\checkpoints\\GoogLeNet_best.pth",
+        "data_dir": "./data",
+        "batch_size": 256,
+        "num_workers": 4,
+        "model": "googlenet",
+        "num_classes": 10,
+        "log_dir": "./test_logs",
+        "experiment": "GoogLeNet_Test",
+        "gpu": true,
+        "progress": true
+    },
+    "results": {
+        "test_accuracy": 99.54,
+        "test_loss": 0.012913462368151522,
+        "tensorboard_logs": "./test_logs\\GoogLeNet_Test_20250617_091729"
+    }
+}

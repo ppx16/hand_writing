@@ -1,0 +1,5 @@
+embeddings {
+  tensor_name: "Confusion_Matrix:00000"
+  metadata_path: "00000/Confusion_Matrix\\metadata.tsv"
+  tensor_path: "00000/Confusion_Matrix\\tensors.tsv"
+}

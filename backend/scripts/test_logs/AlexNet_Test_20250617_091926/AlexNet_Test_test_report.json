@@ -1,0 +1,21 @@
+{
+    "experiment": "AlexNet_Test",
+    "timestamp": "2025-06-17 09:19:31",
+    "parameters": {
+        "checkpoint": ".\\checkpoints\\AlexNet_best.pth",
+        "data_dir": "./data",
+        "batch_size": 256,
+        "num_workers": 4,
+        "model": "alexnet",
+        "num_classes": 10,
+        "log_dir": "./test_logs",
+        "experiment": "AlexNet_Test",
+        "gpu": true,
+        "progress": true
+    },
+    "results": {
+        "test_accuracy": 99.64,
+        "test_loss": 0.01179863391505787,
+        "tensorboard_logs": "./test_logs\\AlexNet_Test_20250617_091926"
+    }
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/backend/scripts/runs/LeNet_summary.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/backend/scripts/test_results/AlexNet_test_20250612-164349.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/backend/scripts/test_results/AlexNet_test_20250614-154834.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/backend/scripts/test_results/AlexNet_test_20250615-221713.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/backend/scripts/test_results/GoogLeNet_test_20250615-221548.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/backend/scripts/test_results/LeNet_test_20250615-205403.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/backend/scripts/test_results/LeNet_test_20250615-221139.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/backend/scripts/test_results/ResNet_test_20250524-105745.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/backend/scripts/test_results/ResNet_test_20250524-110026.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/backend/scripts/test_results/ResNet_test_20250612-163506.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/backend/scripts/test_results/ResNet_test_20250612-164030.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/backend/scripts/test_results/ResNet_test_20250615-225215.txt" charset="GBK" />
+  </component>
+</project>
